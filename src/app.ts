@@ -12,8 +12,6 @@ app.use(cors);
 app.use("/api", rootRouter);
 
 app.listen(process.env.PORT, async () => {
-
-  await connectToDatabase()
-
+  await connectToDatabase();
   console.log("Server started successfully");
 });
